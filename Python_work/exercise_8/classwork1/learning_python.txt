@@ -1,0 +1,14 @@
+I learnt how the print call using str, int, float, var
+I learnt how to assign values in variables
+I learnt how to use if, else, and elif
+I learnt how to use increment and decrement in python
+I learnt how to use both for loop and while loop
+I learnt how to use list, dictionary, tuple and using loop in each of them
+I learnt how to slice in a list
+I learnt how to use method and function
+I learnt how to use input function
+I learnt how to use def function
+I learnt how to use class
+I learnt how to use import statement
+
+

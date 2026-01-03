@@ -1,0 +1,10 @@
+#print(5+3)
+#print(18-10)
+#print(4*2)
+#print(16/2)
+
+favourite_number = 7
+message = f'my favourite number is number {favourite_number} because of Cristiano Ronaldo siuuuuuuuuuuuu!'
+print(message)
+
+# I assigned a value (integer) to my variable and i assigned the variable name "message" so that i can give the reason why i chose this number using the  f''string

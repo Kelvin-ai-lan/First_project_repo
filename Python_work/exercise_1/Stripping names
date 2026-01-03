@@ -1,0 +1,22 @@
+name = "\t kelvin \n"
+print("undmodified:")
+print((name))
+print("\nUsing lstrip()")
+print(name.lstrip())
+print("\nUsing rstrip()")
+print(name.rstrip())
+print("\nUsing strip()")
+print(name.strip())
+
+# according to Chatgpt
+name = '\t\n kelvin ohanugo \t\n'
+print("\nShowing whitespace")
+print(repr(name))
+# I used the fuction repr to show the tab and next line function.
+# it can only work in terminal for the tab and next line to show e.g(command prompt)
+print("\nCancelling left whitespace")
+print(repr(name.lstrip()))
+print("\nCancelling right whitespace")
+print(repr(name.rstrip()))
+print("\nCancelling whitespace")
+print(repr(name.strip()))

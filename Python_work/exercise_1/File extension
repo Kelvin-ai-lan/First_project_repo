@@ -1,0 +1,11 @@
+#file_name = 'python_notes.txt'
+#remove_extension = file_name.removesuffix('.txt')
+#print(remove_extension)
+
+#name = "kelvin Ohanugo"
+#remove_first_name = name.removeprefix("kelvin")
+#print(remove_first_name)
+
+File_Extension = "Python_notes.txt"
+remove_file_Extension = File_Extension.removeprefix("Python_notes")
+print(remove_file_Extension)

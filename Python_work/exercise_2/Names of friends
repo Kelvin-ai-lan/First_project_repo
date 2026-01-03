@@ -1,0 +1,84 @@
+# using lists 
+Names_of_freinds = ['Nweke', 'Awolala', 'Daniel', 'Ofili']
+#print(Names_of_freinds[0].title())
+#print(Names_of_freinds[1].title())
+#print(Names_of_freinds[2].title())
+#print(Names_of_freinds[3].title())
+
+
+Names_of_freinds = ['Nweke', 'Awolala', 'Daniel', 'Ofili']
+#message_1 = f'{Names_of_freinds[0].title()} is my closest friend i will ever have as a friend like him probably my best friend :('
+#message_2 = f'{Names_of_freinds[1].title()} is a great guy, funny sometimes and has a kind heart'
+#message_3 = f'{Names_of_freinds[2].title()} is a cunny guy but he is a respectable guy and knows how to read people' 
+#message_4 = f'{Names_of_freinds[3].title()} is a mouth talker, he talks a lot but he is a nice guy too'
+#print(message_1)
+#print(message_2)
+#print(message_3)
+#print(message_4)
+
+
+
+#Popping Elements from a list
+My_fav_vehicles = ['toyota', 'Lexus 570', 'Range Rover']
+popped = My_fav_vehicles.pop(1)
+#print(f'The car i normally use is {popped.title()}.')
+
+#print(My_fav_vehicles)
+#print(popped)
+
+#Adding elements to a list, but it only adds to the end of a list
+new_list = ["Kelvin"]
+new_list.append("John")
+new_list.append("kiler")
+new_list.append("saturday")
+new_list.append("John connor")
+
+
+
+#deleting Elements from a list
+list = ["Kelvin", "John", "kerry"]
+del list[2]
+#print(list)
+
+#Removing elements from a list
+olist = ["Kelvin", "John", "kerry"]
+olist.remove("Kelvin")
+print(olist)
+
+My_vehicles = ['Venza', 'Lexus 570', 'Range Rover']
+#print(My_vehicles)
+too_expensive = 'Lexus 570'
+message = f'{too_expensive.title()} is way too expensive'
+My_vehicles.remove(too_expensive)
+#print(message)
+#print(My_vehicles)
+
+
+
+#My_fav_vehicles[0] = "bicycle"
+#My_fav_vehicles[1] = "toy car"
+#My_fav_vehicles[2] = "diaper"
+#print(My_fav_vehicles)
+
+#message = f'I would love to own a {My_fav_vehicles[0].title()}' 
+#message_1 = f'{My_fav_vehicles[1].title()} is a very nice car suited for luxury'
+#message_2 = f'{My_fav_vehicles[2].title()} design is a mad design'
+
+#print(message)
+#print(message_1)
+#print(message_2)
+
+#My_fav_vehicles[0] = "bicycle"
+#My_fav_vehicles[1] = "toy car"
+#My_fav_vehicles[2] = "diaper"
+
+# I modified the elements in the list by changing each one
+#message = f'\nI would love to own a {My_fav_vehicles[0].title()}' 
+#message_1 = f'\n{My_fav_vehicles[1].title()} is a very nice car suited for luxury'
+#message_2 = f'\n{My_fav_vehicles[2].title()} design is a mad design'
+
+#print(message)
+#print(message_1)
+#print(message_2)
+
+

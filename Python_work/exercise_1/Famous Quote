@@ -1,0 +1,10 @@
+#Famous_Quote = "Wake up to reality nothing goes according to plan in this acursed world."
+#famous_person = "Uchiha Madara"
+#message = f'{famous_person} once said, "{Famous_Quote}"'
+#print(message)
+
+name = "kelvin ohanugo"
+money = "$2,000"
+year = "2025"
+Goal = f'{name.title()} you will reach your goal of {money} in the year {year}'
+print(Goal)

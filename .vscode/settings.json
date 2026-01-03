@@ -1,0 +1,29 @@
+{
+    "liveServer.settings.CustomBrowser": "chrome:PrivateMode",
+    "sqltools.connections": [
+
+        {
+            "mysqlOptions": {
+                "authProtocol": "xprotocol",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 33060,
+            "driver": "MySQL",
+            "name": "junior",
+            "database": "world",
+            "username": "root",
+            "group": "lol",
+            "connectionTimeout": 15
+        }
+    ],
+    "python-envs.pythonProjects": [
+        {
+            "path": "Python Project",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        }
+    ]
+}

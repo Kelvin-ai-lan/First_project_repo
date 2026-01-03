@@ -1,0 +1,4 @@
+student_first_name = "john"
+student_second_name = "Mark"
+score = "A"
+print(f'Hi {student_first_name} {student_second_name}, you got an {score} in mathematics!')
